@@ -1,0 +1,37 @@
+
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: gray;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: blue;
+
+  transition-property: all;
+  transition-duration: 1s;
+}
+
+.box:hover {
+  /* ----- Rotate */
+  /* transform: rotate(60deg) ; */
+  /* transform: rotatey(60deg); */
+  /* transform: rotatez(60deg); */
+
+  /* -------vScale */
+  /* transform: scale(1.5); */
+
+  /* -------vIF we want both Rotate and Scale */
+  /* transform: rotate(60deg) scale(1.5); */
+
+    /* -------------vTranslate */
+    /* transform: translate(100px, 100px); */
+    /* transform: translateX(50px); */
+
+  background-color: red;
+}

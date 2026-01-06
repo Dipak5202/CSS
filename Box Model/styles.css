@@ -1,0 +1,27 @@
+
+
+
+div{
+    background-color: lightblue;
+    width: 150px;
+    height: 150px;
+    border-color: red;
+    border-width: 5px;
+    border-style: solid;
+    border-radius: 25px;
+    padding-left: 20px;
+    padding-right: 20px;
+
+    margin-top: 40px;
+    margin-left: 50px;
+}
+
+h1{
+    /* text-align: center; */
+    border-color:yellow;
+    border-width: 5px;
+    border-style: solid;
+    border-radius: 20%;
+    padding: 15px;
+    margin: 10px;
+}

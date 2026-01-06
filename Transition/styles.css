@@ -1,0 +1,18 @@
+
+div{
+    width: 200px;
+    height: 100px;
+    background-color: blue;
+    transition-duration: 2s;
+    transition-property: all;
+    transition-timing-function:linear;
+}
+
+div:hover{
+    background-color: red;
+    color: white;
+}
+
+div:active{
+    background-color: green;
+}

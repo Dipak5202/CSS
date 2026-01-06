@@ -1,0 +1,22 @@
+*{
+    padding: 0;
+    margin: 0;
+    color: white;
+}
+
+div{
+    background-color: black;
+    height: 60px;
+}
+
+#logo{
+    color: orange;
+}
+button{
+    background-color: orange;
+}
+
+a{
+    margin-right: 200px;
+    margin-top: 5px;
+}

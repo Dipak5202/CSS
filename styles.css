@@ -1,0 +1,23 @@
+
+/* Universal selector - asterisk */
+*{
+    background-color: red;
+}
+
+/* element selector */
+h1 {
+    color: white;
+    text-align: center;
+    text-decoration: underline;
+}
+
+/* id selector */
+#PARA {
+    font-size: 20px;
+    color: yellow;
+}
+
+/* class selector */
+.styled-button {
+    background-color: blue;
+}
